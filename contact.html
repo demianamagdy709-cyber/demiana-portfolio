@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Demiana Magdy</title><meta name="description" content="Contact page with a validated message form."><link rel="stylesheet" href="css/style.css"></head>
+<body><header><div class="container nav"><a class="logo" href="index.html">DM<span style="color:#e8b86d">.</span></a>
+<button class="menu-btn" aria-expanded="false" aria-label="Toggle navigation">Menu</button><nav class="nav-links"><a href="index.html" class="">Home</a><a href="about.html" class="">About</a><a href="projects.html" class="">Projects</a><a href="faq.html" class="">FAQ</a><a href="contact.html" class="active">Contact</a></nav></div></header>
+
+<main><section class="page-head"><div class="container"><p class="eyebrow">Let's connect</p><h1>Contact me</h1><p class="lead">Send a message using the form below.</p></div></section>
+<section class="section"><div class="container"><h2>Send a message</h2><p class="muted">All fields are required. This demo validates the form in your browser; it does not send data to a server.</p>
+<form id="contact-form" novalidate><div><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name"><p class="error" data-error="name"></p></div><div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><p class="error" data-error="email"></p></div><div><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><p class="error" data-error="message"></p></div><button class="btn" type="submit">Submit message</button><p class="success" hidden>Thank you! Your form has been validated successfully.</p></form></div></section></main>
+
+<footer><div class="container footer-inner"><strong>Demiana Magdy · Portfolio</strong><p>Designed with HTML, CSS and JavaScript · 2026</p></div></footer>
+<script src="js/script.js"></script></body></html>
